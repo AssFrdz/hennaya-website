@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>    
+<style>
+    .italianno{
+        font-family:"Italianno";
+    }
+    *:not(.italianno){
+        font-family: "Lora";
+    }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<title>Henna By Sasou</title>
+</head>
+<body class="w-full max-w-screen flex flex-col">
+
+    <header class="fixed w-full flex justify-center md:p-4">
+        <nav class="flex flex-col bg-[#905537]/75 h-[3rem] md:h-[4rem] w-full max-w-screen md:max-w-[60rem]  px-4 py-2 md:border md:border-[#905537] md:rounded-full md:mx-2">
+             <div class="w-full flex justify-between items-center">
+            <i class="fa-solid fa-bars text-[1.25rem]"></i>
+
+            <span class="italianno text-[1.5rem] md:text-[2rem]">Henna By Sasou</span>
+
+            <i class="fa-brands fa-instagram text-[1.25rem]"></i>
+        </div>
+        <div class="hidden">
+            <a href="#accueil">Accueil</a>
+            <a href="#offre">Nos Offres</a>
+            <a href="#promo">Promotion</a>
+            <a href="#galerie">Galerie</a>
+            <a href="#tarifs">Tarifs</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        </nav>
+       
+    </header>
+
+    <main class="flex flex-col gap-4 ">
+
+        <section id="accueil" class="flex flex-col justify-end bg-[url(home_1.png)] bg-no-repeat bg-bottom bg-cover p-16 md:p-32 h-screen w-full">
+
+
+            <h1 class="italianno text-[3rem]">C’est ici que votre histoire commence.</h1>
+            <p class="md:max-w-[25rem]">Préparez-vous à vivre le plus beau jour de votre vie avec Henna By Sasou. Un instant de détente et de partage avec votre professionnel du henné Sarah.</p>
+
+            <a href="#contact" class="mt-[2rem] border border-[#905537] bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Réserver ma séance</a>
+        
+            <div class="flex w-full justify-center gap-4 mt-8">
+                <div class=" w-4 h-4 md:w-6 md:h-6 bg-[#905537] rounded-full" id="home-1"></div>
+                <div class="w-4 h-4 md:w-6 md:h-6 border border-[5px] border-[#905537] rounded-full" id="home-2"></div>
+                <div class="w-4 h-4 md:w-6 md:h-6 bg-[#905537] rounded-full" id="home-3"></div>
+            </div>
+        </section>
+
+        <section id="offre" class="p-8 flex flex-col">
+            <div class="flex w-full items-center">
+                <hr class="w-[2rem] text-[#905537]">
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <h1 class="mx-2 italianno text-[2rem] md:text-[3rem] text-[#905537]">Nos Offres</h1>
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <hr class="text-[#905537] flex-1">
+            </div>
+
+            <p>Nous proposons différents styles de henna pour allier toutes vos envies. Vous les trouverez par ici.</p>
+
+            <div class="flex flex-wrap justify-center gap-2 mt-8">
+                <div class="w-full sm:w-[30%] sm:min-w-[12rem] h-[15rem] md:min-w-[22.3rem] md:w-[22.5rem] md:h-[27rem] bg-[url(mehendi.png)] bg-cover bg-center p-4"> <span class="text-white text-[2rem]">Mehendi</span></div>
+                <div class="w-full sm:w-[30%] sm:min-w-[12rem] h-[15rem] md:min-w-[22.3rem] md:w-[22.5rem] md:h-[27rem] bg-black bg-[url(fessi.png)] bg-cover bg-center p-4 flex items-end"><span class="text-white text-[2rem]">Berbère</span></div>
+                <div class="w-full sm:w-[30%] sm:min-w-[12rem] h-[15rem] md:min-w-[22.3rem] md:w-[22.5rem] md:h-[27rem] bg-black bg-[url(Khaleeji.png)] bg-cover bg-center p-4"><span class="text-white text-[2rem]">Khaleeji</span></div>
+
+            </div>
+
+            <a href="#contact" class="w-fit m-auto mt-[2rem] border border-[#905537] bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Réserver ma séance</a>
+
+            
+
+        </section>
+
+        <section id="promo" class="w-full flex flex-wrap h-fit md:h-[25rem] sm:h-[25rem] bg-[#B8927F]">
+
+            <img class="bg-[url(promo.png)] object-left w-full sm:w-1/2 md:w-1/2 md:h-full sm:h-full h-[20rem]" src="" alt="">
+
+            <div class="p-4 text-white w-full sm:w-1/2 md:w-1/2 md:h-full sm:h-full h-[20rem] flex flex-col gap-2 justify-center items-center">
+                <div class="flex items-center uppercase">
+                    <i class="fa-solid fa-fan"></i>
+                    <h1 class="font-medium mx-2">Promotion</h1>
+                    <i class="fa-solid fa-fan"></i>
+                </div>
+
+                <h1 class="italianno text-[2rem] md:text-[3rem]">-30 % sur les modèles édition Aid</h1>
+                <p>Avec le code promo ULTRA30</p>
+                <a href="#contact" class="w-fit  mt-[2rem] border border-white bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Réserver ma séance</a>
+
+
+            </div>
+            
+        </section>
+
+        <section id="galerie" class="p-8 flex flex-col min-h-screen">
+
+            <div class="flex w-full items-center">
+                <hr class="w-[2rem] text-[#905537]">
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <h1 class="mx-2 italianno text-[2rem] md:text-[3rem] text-[#905537]">Galerie</h1>
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <hr class="text-[#905537] flex-1">
+            </div>
+
+            <p>Nous proposons différents styles de henna pour allier toutes vos envies. Vous les trouverez par ici.</p>
+
+            <div class="p-8 md:p-16 w-full flex flex-wrap gap-4">
+                <div class="w-full sm:w-[30%] md:w-[30%] flex flex-col gap-4">
+                    <img class="w-full h-[12rem] object-cover object-top object-cover object-bottom flex-1" src="galerie_1.png" alt="" srcset="">
+                    <img class="w-full object-cover object-bottom flex-1" src="galerie_2.png" alt="" srcset="">
+                </div>
+
+                <div class="w-full sm:w-[30%] md:w-[30%] flex flex-col gap-4">
+                    <img class="w-full" src="galerie_3.png" alt="" srcset="">
+                    <img class="w-full object-cover object-bottom flex-1" src="galerie_4.png" alt="" srcset="">
+                </div>
+
+                <div class="w-full sm:w-[30%] md:w-[30%] hidden sm:flex md:flex flex-col gap-4">
+                    <img class="w-full h-[12rem] object-cover object-cover object-bottom flex-1" src="galerie_5.png" alt="" srcset="">
+                    <img class="w-full object-cover object-bottom flex-1" src="galerie_6.png" alt="" srcset="">
+                </div>
+            </div>
+
+           <div class="h-[7rem] w-full z-100 bg-[#905537]/75 backdrop-blur relative bottom-[9rem] flex justify-center items-center">
+                <a href="#contact" class="w-fit  border text-white border-white bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Voir sur insta <i class="fa-brands fa-instagram"></i> </a>
+
+           </div>
+            
+        </section>
+
+        <section id="tarifs" class="p-8 flex flex-col min-h-fit">
+
+            <div class="flex w-full items-center">
+                <hr class="w-[2rem] text-[#905537]">
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <h1 class="mx-2 italianno text-[2rem] md:text-[3rem] text-[#905537]">Tarifs</h1>
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <hr class="text-[#905537] flex-1">
+            </div>
+
+            <p>Nous proposons différents styles de henna pour allier toutes vos envies. Vous les trouverez par ici.</p>
+            
+
+            <div class="p-4 flex flex-wrap gap-4 justify-center">
+                <div class="min-h-[22rem] w-[15rem] flex flex-col justify-between items-center p-4 shadow-xl border border-[#905537]">
+                    <h2 class="text-[1.5rem] text-[#905537]">Mehendi</h2>
+                    <p class="text-center">Style de henné élégant, parfait pour vos fiançailles ou pour des fêtes traditionnelles</p>
+                    <hr class="w-[30%] text-[#905537]">
+                    <div class="flex gap-4 w-full items-center justify-center">
+                        <div class="flex flex-col">
+                            <span>Mariage</span>
+                            <div class="flex flex-col text-[#905537]">
+                                <span class="italianno text-[2.5rem] leading-none">15€</span>
+                                <span>/main</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <span>Invitée</span>
+                            <div class="flex flex-col text-[#905537]">
+                                <span class="italianno text-[2.5rem] leading-none">10€</span>
+                                <span>/main</span>
+                            </div>
+                        </div>
+
+                       
+                    </div>
+                    <a href="#contact" class="border border-[#905537] bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Réserver</a>
+
+                </div>
+
+                <div class="min-h-[22rem] w-[15rem] flex flex-col justify-between items-center p-4 shadow-xl border border-[#905537]">
+                    <h2 class="text-[1.5rem] text-[#905537]">Khaleeji</h2>
+                    <p class="text-center">Style de henné élégant, parfait pour vos fiançailles ou pour des fêtes traditionnelles</p>
+                    <hr class="w-[30%] text-[#905537]">
+                    <div class="flex gap-4 w-full items-center justify-center">
+                        <div class="flex flex-col">
+                            <span>Mariage</span>
+                            <div class="flex flex-col text-[#905537]">
+                                <span class="italianno text-[2.5rem] leading-none">15€</span>
+                                <span>/main</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <span>Invitée</span>
+                            <div class="flex flex-col text-[#905537]">
+                                <span class="italianno text-[2.5rem] leading-none">10€</span>
+                                <span>/main</span>
+                            </div>
+                        </div>
+
+                       
+                    </div>
+                    <a href="#contact" class="border border-[#905537] bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Réserver</a>
+
+                </div>
+
+                <div class="min-h-[22rem] w-[15rem] flex flex-col justify-between items-center p-4 shadow-xl border border-[#905537]">
+                    <h2 class="text-[1.5rem] text-[#905537]">Berbère</h2>
+                    <p class="text-center">Style de henné élégant, parfait pour vos fiançailles ou pour des fêtes traditionnelles</p>
+                    <hr class="w-[30%] text-[#905537]">
+                    <div class="flex gap-4 w-full items-center justify-center">
+                        <div class="flex flex-col">
+                            <span>Mariage</span>
+                            <div class="flex flex-col text-[#905537]">
+                                <span class="italianno text-[2.5rem] leading-none">15€</span>
+                                <span>/main</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col">
+                            <span>Invitée</span>
+                            <div class="flex flex-col text-[#905537]">
+                                <span class="italianno text-[2.5rem] leading-none">10€</span>
+                                <span>/main</span>
+                            </div>
+                        </div>
+
+                       
+                    </div>
+                    <a href="#contact" class="border border-[#905537] bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full">Réserver</a>
+
+                </div>
+
+                
+           
+                
+           
+            </div>
+
+
+
+        </section>
+
+        <section class="p-8 flex flex-col min-h-fit" id="contact">
+
+            <div class="flex w-full items-center">
+                <hr class="w-[2rem] text-[#905537]">
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <h1 class="mx-2 italianno text-[2rem] md:text-[3rem] text-[#905537]">Contact</h1>
+                <i class="fa-solid fa-fan text-[#905537]"></i>
+                <hr class="text-[#905537] flex-1">
+            </div>
+
+            <div class="flex flex-wrap justify-center md:flex-no-wrap">
+
+                <div class="w-full min-w-full sm:min-w-[35rem] md:min-w-[40rem] md:w-1/2 sm:w-1/2 p-8 md:p-16 flex flex-col gap-2">
+                <p>Nous proposons différents styles de henna pour allier toutes vos envies. Vous les trouverez par ici.</p>
+                
+                <form class="flex flex-col gap-2" action="">
+
+                    <label for="mail">Mail :</label>
+                    <input class="border border-[#905537] shadow-sm" type="text" name="mail" id="">
+                    <label for="message">Message :</label>
+                    <textarea class="border border-[#905537] shadow-sm" name="" id="" cols="30" rows="10"></textarea>
+
+                    <button class="m-auto mt-8 border border-[#905537] bg-[#905537]/75 w-fit uppercase px-4 py-2 rounded-full" type="submit">Envoyer</button>
+                </form>
+            
+                </div>
+
+                <div class="min-w-[15rem] sm:min-w-[30rem] md:min-w-[30rem] md:w-1/2 sm:w-1/2 p-8 md:p-16 flex flex-col gap-2 items-center">
+
+                    <div class="bg-[url(contact.png)] bg-cover h-[30rem] sm:h-full md:h-full w-[20rem] sm:w-[25rem] md:w-[25rem] flex flex-col items-center gap-2 p-8">
+                        
+                        <div class="w-32 h-32 bg-[#905537] rounded-full flex justify-center items-center text-white italianno text-[3rem]"> HBS</div>
+                        <h2 class="text-[#905537] italianno text-[3rem] leading-none">Henna By Sasou</h2>
+                    <span>Lyon et ses alentours</span>
+                    <div class="w-full flex gap-2 justify-center items-center flex-wrap">
+                        <span class="underline">henna.by.sasou@gmail.com</span>
+                        <span>+33478567982</span>
+                    </div>
+                    <div class="w-full flex justify-center gap-2">
+                        <span class="bg-[#905537] flex justify-center items-center p-2 rounded-sm"><i class="text-white text-xl fa-brands fa-instagram"></i></span>
+                        <span class="bg-[#905537] flex justify-center items-center p-2 rounded-sm"><i class="text-white text-xl fa-brands fa-tiktok"></i></span>
+                        <span class="bg-[#905537] flex justify-center items-center p-2 rounded-sm"><i class="text-white text-xl fa-brands fa-snapchat"></i></span>
+                    </div>
+
+                    </div>
+                    
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+
+    <footer class="w-full h-fit bg-[#905537] flex flex-col gap-8 md:flex-row justify-center md:justify-between items-center p-8 text-white">
+        <div>
+            <h1 class="text-white italianno text-[1.75rem]">Henna By Sasou</h1>
+            <div class="flex justify-center gap-2 text-white">
+                <span><i class="fa-brands fa-instagram"></i></span>
+                <span><i class="fa-brands fa-tiktok"></i></span>
+                <span><i class="fa-brands fa-snapchat"></i></span>
+            </div>
+        </div>
+        <span class="text-center">Copyright ©️ 2025 Henna By Sasou. <br> All rights reserved.</span>
+
+        <div class="flex flex-col justify-center items-center">
+            <a href="#accueil">Accueil</a>
+            <a href="#offre">Nos Offres</a>
+            <a href="#promo">Promotion</a>
+            <a href="#galerie">Galerie</a>
+            <a href="#tarifs">Tarifs</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+    
+</body>
+</html>
